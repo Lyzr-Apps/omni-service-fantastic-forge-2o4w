@@ -1,0 +1,8 @@
+{
+  "agent_name": "Customer Service Agent",
+  "agent_id": "698f199c13222a950f3299e4",
+  "description": "Handles customer inquiries across chat and voice channels, searches company knowledge base to provide accurate answers, and creates support tickets for complex issues requiring human follow-up",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

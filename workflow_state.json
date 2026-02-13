@@ -1,0 +1,14 @@
+{
+  "agents": [
+    {
+      "name": "Customer Service Agent",
+      "agent_id": "698f199c13222a950f3299e4",
+      "type": "single",
+      "has_voice": true,
+      "has_knowledge_base": true,
+      "rag_id": "698f197e869797813b07eb19",
+      "rag_name": "customerservicekb7yhs",
+      "tools": ["HUBSPOT_CREATE_TICKET"]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Customer Inquiry (Chat or Voice)",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "customer_service_agent",
+        "type": "Agent",
+        "label": "Customer Service Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698f199c13222a950f3299e4",
+        "config": {
+          "name": "Customer Service Agent",
+          "model": "gpt-4.1",
+          "provider": "openai",
+          "temperature": 0.3,
+          "top_p": 1,
+          "has_voice": true,
+          "has_knowledge_base": true,
+          "rag_id": "698f197e869797813b07eb19",
+          "rag_name": "customerservicekb7yhs",
+          "tools": ["HUBSPOT_CREATE_TICKET"]
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Customer Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "customer_service_agent"
+      },
+      {
+        "source": "customer_service_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}
